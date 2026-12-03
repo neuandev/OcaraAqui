@@ -297,7 +297,7 @@ function App() {
                 </div>
                 <a
                   className="botao-ver-mapa"
-                  href="https://www.google.com/maps/search/?api=1&query=Banabui%C3%BA%2C+Cear%C3%A1"
+                  href="https://www.google.com/maps/search/?api=1&query=Ocara%2C+Cear%C3%A1"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -329,13 +329,13 @@ function App() {
                 <div className="mapa-destaques">
                   <iframe
                     title="Mapa de Ocara, Ceará"
-                    src="https://www.google.com/maps?q=Banabui%C3%BA%2C%20Cear%C3%A1&output=embed"
+                    src="https://www.google.com/maps?q=Ocara%2C%20Cear%C3%A1&output=embed"
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
                     allowFullScreen
                   />
                   <a
-                    href="https://www.google.com/maps/search/?api=1&query=Banabui%C3%BA%2C+Cear%C3%A1"
+                    href="https://www.google.com/maps/search/?api=1&query=Ocara%2C+Cear%C3%A1"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
