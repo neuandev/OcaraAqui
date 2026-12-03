@@ -3,23 +3,18 @@ import { orgaos } from './dados/orgaos.js'
 import './App.css'
 
 const servicos = [
-  { nome: 'Saúde', descricao: 'UBS, hospital e serviços de saúde.', icone: '❤️', categoria: 'saude' },
-  { nome: 'Educação', descricao: 'Escolas e serviços educacionais.', icone: '🎓', categoria: 'educacao' },
-  { nome: 'Assistência Social', descricao: 'CRAS e serviços socioassistenciais.', icone: '👥', categoria: 'assistencia' },
-  { nome: 'Cultura', descricao: 'Cultura, eventos e empreendedorismo.', icone: '🎭', categoria: 'cultura' },
-  { nome: 'Agricultura', descricao: 'Serviços agrícolas e inspeção municipal.', icone: '🌱', categoria: 'agricultura' },
-  { nome: 'Pesca', descricao: 'Secretaria Municipal de Pesca.', icone: '🐟', categoria: 'pesca' },
-  { nome: 'Infraestrutura e Obras', descricao: 'Obras e infraestrutura municipal.', icone: '👷', categoria: 'infraestrutura' },
-  { nome: 'Esporte', descricao: 'Secretaria Municipal de Esporte.', icone: '🏆', categoria: 'esporte' },
-  { nome: 'Finanças', descricao: 'Tesouraria e tributação municipal.', icone: '💰', categoria: 'financas' },
-  { nome: 'Prefeitura e Administração', descricao: 'Gabinete, RH, licitação e ouvidoria.', icone: '🏛️', categoria: 'prefeitura' },
-  { nome: 'Meio Ambiente', descricao: 'Autarquia Municipal do Meio Ambiente.', icone: '🌳', categoria: 'meio-ambiente' },
-  { nome: 'Trânsito', descricao: 'Autarquia Municipal de Trânsito.', icone: '🚦', categoria: 'transito' },
-  { nome: 'Água e Esgoto', descricao: 'Serviço Autônomo de Água e Esgoto — SAAE.', icone: '💧', categoria: 'saae' },
-  { nome: 'Educação Estadual', descricao: 'Escola estadual e informações educacionais.', icone: '🎓', categoria: 'educacao-estadual' },
-  { nome: 'Justiça Eleitoral', descricao: 'Localização do Fórum Eleitoral.', icone: '⚖️', categoria: 'forum-eleitoral' },
-  { nome: 'Bancos e Empreendedorismo', descricao: 'Santander, Crediamigo e SEBRAE.', icone: '🏦', categoria: 'apoio-empreendedor' },
-  { nome: 'Todos os Serviços', descricao: 'Consulte todos os órgãos cadastrados.', icone: '▦', categoria: 'todos' },
+  { nome: 'Comércio', descricao: 'Lojas, mercados e empreendimentos locais.', icone: '🛍️', categoria: 'comercio' },
+  { nome: 'Alimentação', descricao: 'Restaurantes, lanchonetes e delivery.', icone: '🍽️', categoria: 'alimentacao' },
+  { nome: 'Saúde', descricao: 'Clínicas, farmácias e atendimento.', icone: '🩺', categoria: 'saude' },
+  { nome: 'Serviços', descricao: 'Serviços úteis para o dia a dia.', icone: '🧰', categoria: 'servicos' },
+  { nome: 'Profissionais', descricao: 'Encontre profissionais da cidade.', icone: '👩‍🔧', categoria: 'profissionais' },
+  { nome: 'Turismo e lazer', descricao: 'Lugares para conhecer e aproveitar.', icone: '🌴', categoria: 'turismo' },
+  { nome: 'Educação', descricao: 'Escolas, cursos e aprendizado.', icone: '📚', categoria: 'educacao' },
+  { nome: 'Transporte', descricao: 'Mobilidade e opções de transporte.', icone: '🚗', categoria: 'transporte' },
+  { nome: 'Agropecuária', descricao: 'Produtos, serviços e negócios rurais.', icone: '🌱', categoria: 'agropecuaria' },
+  { nome: 'Cultura e eventos', descricao: 'Cultura, eventos e atividades locais.', icone: '🎭', categoria: 'cultura' },
+  { nome: 'Administração pública', descricao: 'Informações e serviços públicos.', icone: '🏛️', categoria: 'administracao' },
+  { nome: 'Ver todas as categorias', descricao: 'Explore tudo o que Ocara tem a oferecer.', icone: '▦', categoria: 'todos' },
 ]
 
 const grupos = {
@@ -73,7 +68,7 @@ function irParaConsulta() {
 
 function linkMapa(orgao) {
   return 'https://www.google.com/maps/search/?api=1&query=' +
-    encodeURIComponent(`${orgao.nome}, ${orgao.endereco || ''}, Banabuiú, Ceará`)
+    encodeURIComponent(`${orgao.nome}, ${orgao.endereco || ''}, Ocara, Ceará`)
 }
 
 function App() {
@@ -170,28 +165,28 @@ function App() {
     <div className="app">
       <header className="cabecalho">
         <div className="cabecalho-conteudo">
-          <a className="marca" href="#inicio" aria-label="AcheAqui — início">
-            <span className="marca-icone"><img src={`${import.meta.env.BASE_URL}acheaqui-robo.svg`} alt="" /></span>
+          <a className="marca" href="#inicio" aria-label="OcaraAqui — início">
+            <span className="marca-icone"><img src={`${import.meta.env.BASE_URL}ocaraaqui-marca.svg`} alt="" /></span>
             <span>
-              <strong>AcheAqui</strong>
-              <small>Guia de Serviços Municipais — Banabuiú</small>
+              <strong>OcaraAqui</strong>
+              <small>Tudo de Ocara, pertinho de você.</small>
             </span>
           </a>
-          <p className="cabecalho-frase">Encontre serviços, unidades de saúde,<br /> escolas e muito mais, de forma rápida!</p>
+          <p className="cabecalho-frase">Descubra comércios, serviços, profissionais e lugares de Ocara.</p>
         </div>
       </header>
 
       <main id="inicio">
         <section className="hero" aria-labelledby="titulo-boas-vindas">
           <div className="hero-mascote" aria-hidden="true">
-            <img className="mascote-robo" src={`${import.meta.env.BASE_URL}acheaqui-robo.svg`} alt="Símbolo AcheAqui" />
+            <img className="mascote-robo" src={`${import.meta.env.BASE_URL}ocaraaqui-marca.svg`} alt="Símbolo OcaraAqui" />
           </div>
 
           <div className="hero-conteudo">
             <p className="sobretitulo">SEU GUIA DIGITAL DE BANABUIÚ</p>
-            <h1 id="titulo-boas-vindas">Bem-vindo ao AcheAqui!</h1>
+            <h1 id="titulo-boas-vindas">Tudo de Ocara, pertinho de você.</h1>
             <p className="hero-descricao">
-              Sou seu assistente virtual. Pergunte o que precisar encontrar em Banabuiú.
+              Encontre o que precisa na cidade: comércios, serviços, profissionais e lugares perto de você.
             </p>
 
             <form className="chat-form" onSubmit={enviarPergunta}>
@@ -200,7 +195,7 @@ function App() {
               <input
                 id="pergunta-assistente"
                 type="text"
-                placeholder="Ex.: Onde fica o hospital municipal?"
+                placeholder="Ex.: Onde encontro uma farmácia em Ocara?"
                 value={pergunta}
                 maxLength={2000}
                 disabled={carregando}
@@ -214,7 +209,7 @@ function App() {
             {historico.length === 0 && !carregando && (
               <div className="sugestao-pergunta">
                 <span className="sugestao-icone" aria-hidden="true">♟</span>
-                <span>Experimente perguntar sobre saúde, educação ou serviços municipais.</span>
+                <span>Pergunte sobre comércios, serviços, profissionais e pontos de interesse de Ocara.</span>
               </div>
             )}
 
@@ -229,7 +224,7 @@ function App() {
                 {carregando && (
                   <div className="mensagem mensagem-assistente" role="status">
                     <span className="avatar-mensagem" aria-hidden="true">🤖</span>
-                    <p>Estou consultando os registros do AcheAqui<span className="pontos-carregando">...</span></p>
+                    <p>Estou consultando as informações de Ocara<span className="pontos-carregando">...</span></p>
                   </div>
                 )}
                 {respostaEhErro && <p className="mensagem-erro" role="alert">{resposta}</p>}
@@ -242,7 +237,7 @@ function App() {
           <div className="secao-cabecalho">
             <div>
               <span className="secao-simbolo" aria-hidden="true">▦</span>
-              <h2 id="titulo-servicos">Secretarias e Serviços Disponíveis</h2>
+              <h2 id="titulo-servicos">Explore Ocara por categoria</h2>
             </div>
             <button className="link-ver-todos" type="button" onClick={() => selecionarCategoria('todos')}>
               Ver todos <span aria-hidden="true">→</span>
@@ -256,7 +251,7 @@ function App() {
               <input
                 id="busca-servicos"
                 type="search"
-                placeholder="Ex.: UBS, escola, Cartão SUS, Rinaré..."
+                placeholder="Ex.: mercado, restaurante, farmácia, salão..."
                 value={busca}
                 onChange={(evento) => {
                   setBusca(evento.target.value)
@@ -288,9 +283,7 @@ function App() {
         </section>
 
         {(() => {
-          const destaques = ['apoio-jurema', 'apoio-tanquinhos', 'santander']
-            .map((id) => orgaos.find((orgao) => orgao.id === id))
-            .filter(Boolean)
+          const destaques = orgaos.slice(0, 3)
           const registrosExibidos = resultadosAssistente.length > 0 ? resultadosAssistente : destaques
 
           return (
@@ -299,7 +292,7 @@ function App() {
                 <div>
                   <span className="secao-simbolo" aria-hidden="true">📍</span>
                   <h2 id="titulo-registros">
-                    {resultadosAssistente.length > 0 ? 'Registros consultados no AcheAqui' : 'Registros em destaque no AcheAqui'}
+                    {resultadosAssistente.length > 0 ? 'Resultados encontrados em Ocara' : 'Conheça lugares de Ocara'}
                   </h2>
                 </div>
                 <a
@@ -321,7 +314,7 @@ function App() {
                       </div>
                       <div className="registro-info">
                         <h3>{orgao.nome}</h3>
-                        <p>{orgao.endereco || 'Endereço a confirmar'} · Banabuiú-CE</p>
+                        <p>{orgao.endereco || 'Endereço a confirmar'} · Ocara-CE</p>
                         <div className="registro-acoes">
                           <button type="button" onClick={() => abrirOrgao(orgao)}>Ver detalhes</button>
                           {orgao.endereco && !normalizar(orgao.endereco).includes('confirmar') && (
@@ -335,7 +328,7 @@ function App() {
 
                 <div className="mapa-destaques">
                   <iframe
-                    title="Mapa de Banabuiú, Ceará"
+                    title="Mapa de Ocara, Ceará"
                     src="https://www.google.com/maps?q=Banabui%C3%BA%2C%20Cear%C3%A1&output=embed"
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
@@ -351,7 +344,7 @@ function App() {
                 </div>
               </div>
               <p className="nota-registros">
-                Consulte os detalhes e a localização dos serviços cadastrados no AcheAqui.
+                Estamos preparando o guia local. Em breve, você encontrará informações verificadas sobre Ocara.
               </p>
             </section>
           )
@@ -369,12 +362,12 @@ function App() {
 
             {!orgaoSelecionado ? (
               <>
-                <p className="texto-resultado">{orgaosFiltrados.length} registro(s) encontrado(s). Selecione uma unidade para consultar.</p>
+                <p className="texto-resultado">{orgaosFiltrados.length} resultado(s) encontrado(s).</p>
                 {orgaosFiltrados.length === 0 ? (
                   <div className="estado-vazio">
                     <span aria-hidden="true">🔎</span>
-                    <strong>Nenhum serviço encontrado</strong>
-                    <p>Tente pesquisar por outro nome ou localidade.</p>
+                    <strong>Ainda estamos cadastrando informações</strong>
+                    <p>Estamos preparando uma base confiável de comércios, serviços e pontos de interesse de Ocara.</p>
                   </div>
                 ) : (
                   Object.entries(orgaosAgrupados).map(([grupo, lista]) => (
@@ -407,8 +400,8 @@ function App() {
                 </button>
                 <h3>{orgaoSelecionado.nome}</h3>
                 <p><strong>Localização:</strong> {orgaoSelecionado.endereco || 'A confirmar'}</p>
-                <p><strong>Município:</strong> Banabuiú — CE</p>
-                <p><strong>CEP:</strong> 63960-000</p>
+                <p><strong>Município:</strong> Ocara — CE</p>
+                <p><strong>CEP:</strong> CEP a confirmar</p>
                 {orgaoSelecionado.setores?.length > 0 && (
                   <>
                     <h4>Setores e serviços disponíveis</h4>
@@ -432,7 +425,7 @@ function App() {
         <section className="assistente-status" aria-label="Status do assistente virtual">
           <span className="status-icone" aria-hidden="true">◷</span>
           <div>
-            <h2>Assistente Virtual AcheAqui</h2>
+            <h2>Assistente Virtual OcaraAqui</h2>
             <p>Consulte informações sobre secretarias, unidades, setores e serviços cadastrados.</p>
             <span className="status-online"><i /> Online · Pronto para ajudar!</span>
           </div>
@@ -443,7 +436,7 @@ function App() {
       <footer className="rodape">
         <div className="rodape-conteudo">
           <span aria-hidden="true">♥</span>
-          <p>AcheAqui — Projeto de Extensão ACE 6 | Sistemas de Informação · Banabuiú-CE</p>
+          <p>OcaraAqui — Projeto de Extensão ACE 6 | Sistemas de Informação · Ocara-CE</p>
           <a href="#inicio">Voltar ao topo ↑</a>
         </div>
       </footer>
