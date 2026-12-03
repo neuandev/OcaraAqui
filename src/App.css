@@ -2,8 +2,8 @@
 
 :root {
   font-family: 'Inter', Arial, Helvetica, sans-serif;
-  color: #12366d;
-  background: #edf4ff;
+  color: #244a36;
+  background: #f4f8f2;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -25,7 +25,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  background: #edf4ff;
+  background: #f4f8f2;
 }
 
 button,
@@ -42,7 +42,7 @@ input {
 button:focus-visible,
 a:focus-visible,
 input:focus-visible {
-  outline: 3px solid #79b4ff;
+  outline: 3px solid #f5b16f;
   outline-offset: 3px;
 }
 
@@ -53,17 +53,17 @@ input:focus-visible {
 .app {
   min-height: 100vh;
   overflow: hidden;
-  color: #18345f;
+  color: #244a36;
   background:
     radial-gradient(ellipse at 8% 18%, rgba(201, 224, 255, 0.45), transparent 35%),
-    #edf4ff;
+    #f4f8f2;
 }
 
 .cabecalho {
   position: relative;
   overflow: hidden;
   color: #ffffff;
-  background: linear-gradient(112deg, #07377c 0%, #0755ad 58%, #1680d0 100%);
+  background: linear-gradient(112deg, #145c3b 0%, #1d754b 58%, #f28a2e 100%);
 }
 
 .cabecalho::before,
@@ -140,14 +140,14 @@ input:focus-visible {
 
 .marca small {
   margin-top: 3px;
-  color: #d7eaff;
+  color: #fff0df;
   font-size: 12px;
   font-weight: 500;
 }
 
 .cabecalho-frase {
   margin: 0;
-  color: #e4f2ff;
+  color: #fff0df;
   font-size: 13px;
   line-height: 1.6;
   text-align: right;
@@ -303,7 +303,7 @@ input:focus-visible {
   padding: 9px 2px;
   border: 0;
   outline: 0;
-  color: #18345f;
+  color: #244a36;
   background: transparent;
   font-size: 14px;
 }
@@ -382,7 +382,7 @@ input:focus-visible {
   border: 1px solid #dce9fb;
   border-radius: 14px;
   color: #173966;
-  background: #eaf3ff;
+  background: #fff1e3;
   font-size: 13px;
   line-height: 1.65;
   white-space: pre-wrap;
@@ -593,7 +593,7 @@ input:focus-visible {
   flex: 0 0 52px;
   place-items: center;
   border-radius: 50%;
-  background: #eaf3ff;
+  background: #fff1e3;
   font-size: 27px;
 }
 
@@ -974,19 +974,19 @@ input:focus-visible {
 }
 
 .rodape-conteudo > span {
-  color: #9bd4ff;
+  color: #ffd0a6;
   font-size: 20px;
 }
 
 .rodape p {
   flex: 1;
   margin: 0;
-  color: #e0efff;
+  color: #fff0df;
   font-size: 10px;
 }
 
 .rodape a {
-  color: #e1f0ff;
+  color: #fff0df;
   font-size: 10px;
   font-weight: 600;
   text-decoration: none;
@@ -1255,10 +1255,10 @@ input:focus-visible {
   align-items: center;
   gap: 7px;
   padding: 9px 13px;
-  border: 1px solid #9fc4f4;
+  border: 1px solid #f6bf8a;
   border-radius: 10px;
-  color: #0754ae;
-  background: #eaf3ff;
+  color: #176b45;
+  background: #fff1e3;
   font-size: 11px;
   font-weight: 800;
   text-decoration: none;
@@ -1266,7 +1266,7 @@ input:focus-visible {
 }
 
 .botao-ver-mapa:hover {
-  background: #dcecff;
+  background: #e7f3e9;
 }
 
 .registros-com-mapa {
@@ -1299,7 +1299,7 @@ input:focus-visible {
   overflow: hidden;
   background:
     linear-gradient(135deg, rgba(5, 68, 142, .1), rgba(34, 132, 208, .22)),
-    repeating-linear-gradient(135deg, #dcecff 0 12px, #eaf3ff 12px 24px);
+    repeating-linear-gradient(135deg, #e7f3e9 0 12px, #fff1e3 12px 24px);
 }
 
 .registro-foto::before,
@@ -1327,7 +1327,7 @@ input:focus-visible {
   place-items: center;
   border: 1px solid rgba(255, 255, 255, .8);
   border-radius: 15px;
-  color: #0754ae;
+  color: #176b45;
   background: rgba(255, 255, 255, .86);
   font-size: 22px;
   box-shadow: 0 5px 14px rgba(15, 66, 128, .12);
@@ -1336,13 +1336,13 @@ input:focus-visible {
 .registro-foto-1 {
   background:
     linear-gradient(135deg, rgba(7, 84, 174, .12), rgba(57, 153, 217, .2)),
-    repeating-linear-gradient(45deg, #e5f1ff 0 12px, #d4e8ff 12px 24px);
+    repeating-linear-gradient(45deg, #e2f0e5 0 12px, #d5eadb 12px 24px);
 }
 
 .registro-foto-2 {
   background:
     linear-gradient(135deg, rgba(9, 103, 148, .12), rgba(71, 173, 190, .2)),
-    repeating-linear-gradient(135deg, #e2f3f8 0 12px, #d5edf3 12px 24px);
+    repeating-linear-gradient(135deg, #fff0df 0 12px, #ffe4c8 12px 24px);
 }
 
 .cartao-registro-foto .registro-info {
@@ -1370,9 +1370,9 @@ input:focus-visible {
   min-height: 100%;
   min-height: 250px;
   overflow: hidden;
-  border: 1px solid #d9e7f8;
+  border: 1px solid #d9e9dd;
   border-radius: 15px;
-  background: #e5effb;
+  background: #e8f2e9;
   box-shadow: 0 4px 12px rgba(24, 79, 148, .06);
 }
 
@@ -1397,7 +1397,7 @@ input:focus-visible {
   transform: translateX(50%);
   border-radius: 10px;
   color: #fff;
-  background: #123f77;
+  background: #145c3b;
   box-shadow: 0 4px 12px rgba(0, 0, 0, .2);
   font-size: 11px;
   font-weight: 700;
@@ -1478,3 +1478,16 @@ input:focus-visible {
     box-sizing: border-box;
   }
 }
+
+
+/* Identidade visual OcaraAqui */
+:root { --ocara-verde: #145c3b; --ocara-verde-claro: #e7f3e9; --ocara-laranja: #f28a2e; }
+.cabecalho { background: linear-gradient(112deg, #10452f 0%, #176b45 62%, #f28a2e 125%); }
+.hero { border-color: rgba(242, 138, 46, .25); }
+.sobretitulo, .status-online { color: #176b45; }
+.chat-form button, .botao-voltar, .registro-acoes button { background: #176b45; }
+.chat-form button:hover, .registro-acoes button:hover { background: #10452f; }
+.icone-servico { color: #176b45; background: #e7f3e9; }
+.cartao-servico:hover, .cartao-selecionado { border-color: #f28a2e; }
+.rodape { background: linear-gradient(110deg, #10452f, #176b45 72%, #f28a2e); }
+.mapa-destaques { border-color: #d9e9dd; background: #e8f2e9; }
