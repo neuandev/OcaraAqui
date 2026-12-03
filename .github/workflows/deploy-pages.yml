@@ -1,4 +1,4 @@
-name: Deploy AcheAqui no GitHub Pages
+name: Deploy OcaraAqui no GitHub Pages
 
 on:
   push:
@@ -32,7 +32,7 @@ jobs:
 
       - name: Compilar aplicação
         env:
-          VITE_API_URL: https://acheaqui-api.onrender.com
+          VITE_API_URL: https://ocaraaqui-api.onrender.com
         run: npm run build
 
       - name: Preparar artefato do Pages
