@@ -31,9 +31,9 @@ const MAX_BODY = 20_000
 const MAX_HISTORY = 10
 const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash-lite'
 
-const instrucoes = `Você é o Assistente Virtual do AcheAqui, guia de serviços públicos de Banabuiú, Ceará.
+const instrucoes = `Você é o Assistente Virtual do OcaraAqui, guia de serviços públicos de Ocara, Ceará.
 Responda sempre em português brasileiro, com linguagem simples, cordial e objetiva.
-Use exclusivamente os registros fornecidos em "Dados recuperados do AcheAqui" para informar órgãos, endereços, setores e serviços.
+Use exclusivamente os registros fornecidos em "Dados recuperados do OcaraAqui" para informar órgãos, endereços, setores e serviços.
 Nunca invente telefones, WhatsApp, horários, documentos exigidos, preços, procedimentos, disponibilidade ou endereços.
 Quando o dado estiver ausente, diga claramente que ele não consta no cadastro atual e recomende confirmar diretamente com o órgão responsável.
 Quando o endereço ou observação indicar "a confirmar", deixe explícito que a informação é preliminar e ainda precisa de confirmação.
@@ -79,7 +79,7 @@ const server = createServer(async (req, res) => {
   const url = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`)
 
   if (req.method === 'GET' && url.pathname === '/api/health') {
-    return responder(res, 200, { status: 'ok', service: 'acheaqui-api' })
+    return responder(res, 200, { status: 'ok', service: 'ocaraaqui-api' })
   }
 
   if (req.method !== 'POST' || url.pathname !== '/api/chat') {
@@ -112,9 +112,15 @@ const server = createServer(async (req, res) => {
       mensagem,
     ].join(' ')
     const registros = buscarOrgaos(consultaParaRecuperacao, 8)
-    const contexto = registros.length
-      ? JSON.stringify(registros, null, 2)
-      : 'Nenhum registro relevante foi localizado na base atual.'
+
+    if (!registros.length) {
+      return responder(res, 200, {
+        answer: 'Ainda estamos preparando o guia de Ocara e validando os primeiros cadastros. Por enquanto, não tenho informações verificadas para responder a essa pergunta. Em breve, você poderá consultar comércios, serviços e profissionais locais por aqui.',
+        sources: [],
+      })
+    }
+
+    const contexto = JSON.stringify(registros, null, 2)
 
     const respostaGemini = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`,
@@ -133,7 +139,7 @@ const server = createServer(async (req, res) => {
             {
               role: 'user',
               parts: [{
-                text: `Pergunta atual: ${mensagem}\n\nDados recuperados do AcheAqui (fonte de verdade):\n${contexto}`,
+                text: `Pergunta atual: ${mensagem}\n\nDados recuperados do OcaraAqui (fonte de verdade):\n${contexto}`,
               }],
             },
           ],
@@ -182,5 +188,5 @@ const server = createServer(async (req, res) => {
 })
 
 server.listen(PORT, () => {
-  console.log(`AcheAqui API disponível em http://localhost:${PORT}`)
+  console.log(`OcaraAqui API disponível em http://localhost:${PORT}`)
 })
