@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   // O nome do repositório é usado como caminho-base no GitHub Pages.
-  base: '/acheaqui/',
+  base: '/OcaraAqui/',
   plugins: [react()],
   server: {
     proxy: {
