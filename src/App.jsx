@@ -183,7 +183,7 @@ function App() {
           </div>
 
           <div className="hero-conteudo">
-            <p className="sobretitulo">SEU GUIA DIGITAL DE BANABUIÚ</p>
+            <p className="sobretitulo">SEU GUIA DIGITAL DE OCARA</p>
             <h1 id="titulo-boas-vindas">Tudo de Ocara, pertinho de você.</h1>
             <p className="hero-descricao">
               Encontre o que precisa na cidade: comércios, serviços, profissionais e lugares perto de você.
