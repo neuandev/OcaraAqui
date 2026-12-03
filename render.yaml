@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: acheaqui-api
+    name: ocaraaqui-api
     runtime: node
     plan: free
     buildCommand: npm ci
